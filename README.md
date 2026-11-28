@@ -34,7 +34,8 @@ Copia `.env.example` a `.env` y ajusta los valores:
 
 | Variable | Descripción |
 |----------|-------------|
-| `VITE_WEB_APP_URL` | URL base de la aplicación web (sin barra final). Enlaces del hero y CTAs. |
+| `VITE_WEB_APP_URL` | URL base de la aplicación web (sin barra final). CTAs de suscripciones y segmentos. |
+| `VITE_APP_DISTRIBUTION_URL` | Enlace de Firebase App Distribution al que redirigen los botones “Empezar” (opcional; por defecto, la app del Admin). |
 | `VITE_YOUTUBE_PRODUCT_ID` | ID de YouTube para el vídeo de producto (opcional). |
 | `VITE_YOUTUBE_TEAM_ID` | ID de YouTube para el vídeo del equipo (opcional). |
 | `VITE_DEVELOPER_URL` | URL opcional para el enlace “Desarrollado por” en el pie. |

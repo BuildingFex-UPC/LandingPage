@@ -10,7 +10,7 @@ const videos = [
     titleKey: 'videos.productTitle',
   },
   {
-    id: '1LYzN6tHzos',
+    id: 'anL_HGFmTdA',
     titleKey: 'videos.teamTitle',
   },
 ]

@@ -2,9 +2,7 @@
 import { ref, onMounted } from 'vue'
 import { useI18n } from 'vue-i18n'
 import Button from 'primevue/button'
-import { webAppUrl } from '@/marketing/infrastructure/envConfig.js'
-
-const webAppLoginUrl = webAppUrl('/login')
+import { APP_DISTRIBUTION_URL } from '@/marketing/infrastructure/envConfig.js'
 
 const { t } = useI18n()
 
@@ -34,7 +32,7 @@ onMounted(() => {
           <Button
             class="hero__cta"
             as="a"
-            :href="webAppLoginUrl"
+            :href="APP_DISTRIBUTION_URL"
             :label="t('hero.ctaPrimary')"
             icon="pi pi-arrow-right"
             iconPos="right"

@@ -5,9 +5,7 @@ import { RouterLink, useRoute } from 'vue-router'
 import Button from 'primevue/button'
 import LocaleSwitcher from './LocaleSwitcher.vue'
 import { MarketingRouteNames } from '@/marketing/domain/marketingRoutes.js'
-import { webAppUrl } from '@/marketing/infrastructure/envConfig.js'
-
-const webAppLoginUrl = webAppUrl('/login')
+import { APP_DISTRIBUTION_URL } from '@/marketing/infrastructure/envConfig.js'
 
 const { t } = useI18n()
 const route = useRoute()
@@ -132,7 +130,7 @@ function navLinkIsActive(hash) {
           <LocaleSwitcher class="locale" />
           <Button
             as="a"
-            :href="webAppLoginUrl"
+            :href="APP_DISTRIBUTION_URL"
             :label="t('header.start')"
             outlined
             rounded
@@ -183,7 +181,7 @@ function navLinkIsActive(hash) {
           <div class="mobile-drawer__footer">
             <Button
               as="a"
-              :href="webAppLoginUrl"
+              :href="APP_DISTRIBUTION_URL"
               :label="t('header.start')"
               icon="pi pi-arrow-right"
               iconPos="right"
